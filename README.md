@@ -8,12 +8,11 @@ Pangolin Prime is a custom CSS theme for Jellyfin based on [GlassFin](https://gi
 The theme keeps the glass-style look of GlassFin while changing the layout, navigation, media presentation, and other UI elements to better match how I want Jellyfin to look and work. This is a personal customization project and will continue to change as I test new ideas.
 
 <div align="center" style="display: flex; gap: 5px; justify-content: center;">
-  <!-- Replace YOUR-GITHUB-USERNAME and Pangolin-Prime after creating the repository -->
-  <a href="https://github.com/YOUR-GITHUB-USERNAME/Pangolin-Prime/releases/latest">
-    <img src="https://img.shields.io/github/v/release/YOUR-GITHUB-USERNAME/Pangolin-Prime?label=Latest%20Release&labelColor=555555&style=for-the-badge" alt="Latest Release">
+  <a href="https://github.com/NickR240/Pangolin-Prime/releases/latest">
+    <img src="https://img.shields.io/github/v/release/NickR240/Pangolin-Prime?label=Latest%20Release&labelColor=555555&style=for-the-badge" alt="Latest Release">
   </a>
-  <a href="https://github.com/YOUR-GITHUB-USERNAME/Pangolin-Prime/stargazers">
-    <img src="https://img.shields.io/github/stars/YOUR-GITHUB-USERNAME/Pangolin-Prime?label=Stars&labelColor=555555&style=for-the-badge" alt="GitHub Stars">
+  <a href="https://github.com/NickR240/Pangolin-Prime/stargazers">
+    <img src="https://img.shields.io/github/stars/NickR240/Pangolin-Prime?label=Stars&labelColor=555555&style=for-the-badge" alt="GitHub Stars">
   </a>
 </div>
 
@@ -119,10 +118,10 @@ Add updated screenshots to `Visuals/Mobile/` and replace the placeholder paths b
 
 ### Development Version
 
-Replace `YOUR-GITHUB-USERNAME` with your GitHub username after the repository is created.
+
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/YOUR-GITHUB-USERNAME/Pangolin-Prime@main/Theme/Pangolin-Prime.css");
+@import url("https://cdn.jsdelivr.net/gh/NickR240/Pangolin-Prime@main/Theme/Pangolin-Prime.css");
 ```
 
 ### Latest Release
@@ -130,7 +129,7 @@ Replace `YOUR-GITHUB-USERNAME` with your GitHub username after the repository is
 Use this after releases and versioned theme files are set up.
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/YOUR-GITHUB-USERNAME/Pangolin-Prime@latest/Theme/Pangolin-Prime.css");
+@import url("https://cdn.jsdelivr.net/gh/NickR240/Pangolin-Prime@latest/Theme/Pangolin-Prime.css");
 ```
 
 ### Install in Jellyfin
@@ -156,7 +155,7 @@ Requires the [Media Bar plugin](https://github.com/IAmParadox27/jellyfin-plugin-
 Media Bar styling may be included in the main theme or kept in a separate file depending on how the project develops.
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/YOUR-GITHUB-USERNAME/Pangolin-Prime@main/Theme/Plugins/MediaBar.css");
+@import url("https://cdn.jsdelivr.net/gh/NickR240/Pangolin-Prime@main/Theme/Plugins/MediaBar.css");
 ```
 
 Remove this import line to disable only the Media Bar styling.
@@ -191,7 +190,7 @@ Theme/
 Example optional import:
 
 ```css
-@import url("https://cdn.jsdelivr.net/gh/YOUR-GITHUB-USERNAME/Pangolin-Prime@main/Theme/Options/PosterButtons.css");
+@import url("https://cdn.jsdelivr.net/gh/NickR240/Pangolin-Prime@main/Theme/Options/PosterButtons.css");
 ```
 
 ---
