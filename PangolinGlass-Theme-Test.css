@@ -113,7 +113,6 @@
     --loginPageBgUrl: none;
     --loginPageText: "Welcome Back";
     --loginBrandName: "PANGOLIN MEDIA";
-    --loginSubtitle: "Sign in to access your media";
     --loginFooterText: "Pangolin Media";
 
     /* use 2.8em keep the overlay play button at bottom-left corner [default];
@@ -3663,7 +3662,7 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
 .manualLoginForm,
 .visualLoginForm {
     position: relative;
-    padding-top: 8.2rem;
+    padding-top: 6.3rem;
 }
 
 /* PANGOLIN MEDIA */
@@ -3690,10 +3689,10 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
 /* Welcome heading and subtitle */
 .manualLoginForm::after,
 .visualLoginForm::after {
-    content: var(--loginPageText) "\A" var(--loginSubtitle);
-    white-space: pre;
+    content: var(--loginPageText);
+    white-space: normal;
     position: absolute;
-    top: 3.02rem;
+    top: 3.05rem;
     left: 0;
     right: 0;
     display: block;
@@ -3702,7 +3701,7 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
     font-family: "Inter", sans-serif;
     font-size: 1.70rem;
     font-weight: 760;
-    line-height: 1.78;
+    line-height: 1.2;
     text-align: center;
     letter-spacing: -0.025em;
     text-shadow: 0 1px 2px rgba(0, 0, 0, 0.28);
@@ -3883,6 +3882,79 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
     text-align: center;
 }
 
+
+
+/* Hide Jellyfin's configured splash/backdrop image on the login page. */
+body:has(#loginPage:not(.hide)) .backdropContainer,
+body:has(#loginPage:not(.hide)) .backdropImage,
+body:has(#loginPage:not(.hide)) .backgroundContainer.withBackdrop {
+    display: none !important;
+    background-image: none !important;
+}
+
+body:has(#loginPage:not(.hide)) .backgroundContainer,
+#loginPage .backgroundContainer,
+#loginPage .backdropContainer,
+#loginPage .backdropImage {
+    background-image: none !important;
+    background: transparent !important;
+}
+
+/* Remove Quick Connect from this custom login layout. */
+#loginPage #btnQuick,
+#loginPage #btnQuickConnect,
+#loginPage .btnQuick,
+#loginPage .btnQuickConnect,
+#loginPage [data-action="quickconnect"],
+#loginPage [data-action="quickConnect"] {
+    display: none !important;
+}
+
+/* Place Forgot Password beside Remember Me, like the reference design. */
+#loginPage #btnForgotPassword,
+#loginPage .btnForgotPassword,
+#loginPage [data-action="forgotpassword"],
+#loginPage [data-action="forgotPassword"] {
+    position: absolute !important;
+    top: 17.55rem;
+    right: 0;
+    width: auto !important;
+    min-height: 0 !important;
+    margin: 0 !important;
+    padding: 0.2rem 0 !important;
+    color: #1685ff !important;
+    background: transparent !important;
+    border: 0 !important;
+    border-radius: 0 !important;
+    box-shadow: none !important;
+    font-size: 0.78rem !important;
+    font-weight: 500 !important;
+    line-height: 1.2 !important;
+    text-transform: none !important;
+    transform: none !important;
+}
+
+#loginPage #btnForgotPassword:hover,
+#loginPage .btnForgotPassword:hover,
+#loginPage [data-action="forgotpassword"]:hover,
+#loginPage [data-action="forgotPassword"]:hover {
+    color: #67b0ff !important;
+    text-decoration: underline;
+    filter: none !important;
+    transform: none !important;
+}
+
+@media (max-width: 40rem) {
+    #loginPage #btnForgotPassword,
+    #loginPage .btnForgotPassword,
+    #loginPage [data-action="forgotpassword"],
+    #loginPage [data-action="forgotPassword"] {
+        top: 17.1rem;
+        right: 0;
+        font-size: 0.76rem !important;
+    }
+}
+
 /* User-selection login page */
 #loginPage .padded-left.padded-right.padded-bottom-page:has(.visualLoginForm:not(.hide)) {
     width: min(100%, 40rem);
@@ -3911,7 +3983,7 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
 
     .manualLoginForm,
     .visualLoginForm {
-        padding-top: 7.55rem;
+        padding-top: 5.95rem;
     }
 
     .manualLoginForm::before,
@@ -3923,9 +3995,9 @@ ul.MuiList-root.MuiMenu-list.MuiList-dense > div:first-child {
 
     .manualLoginForm::after,
     .visualLoginForm::after {
-        top: 2.72rem;
+        top: 2.75rem;
         font-size: 1.46rem;
-        line-height: 1.82;
+        line-height: 1.2;
     }
 
     #loginPage::after {
